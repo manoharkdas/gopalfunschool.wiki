@@ -1,16 +1,17 @@
 ## Week#1
 * [BG 10.8](https://vedabase.io/en/library/bg/10/8/) - aham sarvasya prabhavo
-* Prayers 
+* [Prayers-1](https://github.com/manoharkdas/gopalfunschool/blob/main/study/GFS_1.pdf) 
 `   - Hare Krishna mahamantra `
    `- Om agyana timirandhasya `
    `- Guru Brahma Guru Vishnu `
 * Songs - [Krishna Krishna Krishna he](https://vedabase.io/en/library/kb/introduction/)
 * Stories 
     `- [Krishna Book Chapter 1](https://vedabase.io/en/library/kb/1/) - The Advent of Lord Krishna` 
+* Home work - Painting - [Baby Krishna ](https://github.com/manoharkdas/gopalfunschool/blob/main/paintings/baby_krishna.png)
 
 ## Week#2 - Practice and more stories
 * [BG 10.8](https://vedabase.io/en/library/bg/10/8/) - aham sarvasya prabhavo
-* Prayers - Practice
+* [Prayers-1](https://github.com/manoharkdas/gopalfunschool/blob/main/study/GFS_1.pdf) - Practice
 `   - Hare Krishna mahamantra `
    `- Om agyana timirandhasya `
    `- Guru Brahma Guru Vishnu `
