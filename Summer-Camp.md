@@ -1,4 +1,4 @@
-## Week#1
+## Week#1 - Intro 
 * [BG 10.8](https://vedabase.io/en/library/bg/10/8/) - aham sarvasya prabhavo
 * [Prayers-1](https://github.com/manoharkdas/gopalfunschool/blob/main/study/GFS_1.pdf) 
 `   - Hare Krishna mahamantra `
