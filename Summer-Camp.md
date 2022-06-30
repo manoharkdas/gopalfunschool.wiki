@@ -6,7 +6,7 @@
    `- Guru Brahma Guru Vishnu `
 * Songs - [Krishna Krishna Krishna he](https://vedabase.io/en/library/kb/introduction/)
 * Stories 
-    `- [Krishna Book Chapter 1](https://vedabase.io/en/library/kb/1/) - The Advent of Lord Krishna` 
+    - [Krishna Book Chapter 1](https://vedabase.io/en/library/kb/1/) - The Advent of Lord Krishna 
 * Home work - Painting - [Baby Krishna ](https://github.com/manoharkdas/gopalfunschool/blob/main/paintings/baby_krishna.png)
 
 ## Week#2 - Practice and more stories
