@@ -17,5 +17,5 @@
    `- Guru Brahma Guru Vishnu `
 * Songs - Practice - [Krishna Krishna Krishna he](https://vedabase.io/en/library/kb/introduction/) `
 * Stories - [Krishna book for children Chapter 2-3](https://kids.iskcondesiretree.com/eBooks/Krishna_Book/Krishna_Book.pdf) and [Krishna Book Chapter 1](https://vedabase.io/en/library/kb/2/) - Prayers by demigods and Birth of Lord Krishna 
-* Home Work - Read [Krishna book for children Chapter 2-3](https://kids.iskcondesiretree.com/eBooks/Krishna_Book/Krishna_Book.pdf)
+* Home Work - Practice reciting BG 10.8, other verses and Songs and Read [Krishna book for children Chapter 2-3](https://kids.iskcondesiretree.com/eBooks/Krishna_Book/Krishna_Book.pdf)
 and [Stories from Srimad Bhagavatam- Part I](https://kids.iskcondesiretree.com/eBooks/Stories_from_Srimad_Bhagavatam/Stories_from_Srimad_Bhagavatam_Level_02_-_Part-01.pdf)
