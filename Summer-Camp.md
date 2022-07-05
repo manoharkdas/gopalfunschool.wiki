@@ -36,6 +36,7 @@ and [Stories from Srimad Bhagavatam- Part I] - Ambrish Maharaj (https://kids.isk
 
 ## References 
 * Bhagavad-gita [BG 10.8](https://vedabase.io/en/library/bg/10/8/)
+* BG Activity Book - https://github.com/manoharkdas/gopalfunschool/blob/main/BG/
 * [Krishna Book](https://vedabase.io/en/library/kb/) by Srila Prabhupada 
 * [Krishna book for children](https://kids.iskcondesiretree.com/eBooks/Krishna_Book/Krishna_Book.pdf)
 * Song - [Krsna Krsna Krsna Krsna (from the Krsna book)](http://kksongs.org/songs/k/krsnakrsnakrsnakrsna.html)
