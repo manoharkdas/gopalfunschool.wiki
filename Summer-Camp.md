@@ -20,6 +20,19 @@
 * Home Work - Practice reciting BG 10.8, other verses and Songs and Read [Krishna book for children Chapter 2-3](https://kids.iskcondesiretree.com/eBooks/Krishna_Book/Krishna_Book.pdf)
 and [Stories from Srimad Bhagavatam- Part I](https://kids.iskcondesiretree.com/eBooks/Stories_from_Srimad_Bhagavatam/Stories_from_Srimad_Bhagavatam_Level_02_-_Part-01.pdf)
 
+## Week#3 - Practice and more stories
+* [BG 10.8](https://vedabase.io/en/library/bg/10/8/) - aham sarvasya prabhavo and [BG 10.9](https://vedabase.io/en/library/bg/10/9/)
+* [Prayers-1](https://github.com/manoharkdas/gopalfunschool/blob/main/study/GFS_1.pdf) - Practice
+`   - Hare Krishna mahamantra `
+   `- Om agyana timirandhasya `
+   `- Om namo Bhagavate vasudevaya `
+   `- Guru Brahma Guru Vishnu `
+* Songs - Practice - [Krishna Krishna Krishna he](https://vedabase.io/en/library/kb/introduction/) `
+* Yoga Asanas- Pawan Muktasana series 
+* Stories - [Krishna book for children Bal Lila](https://kids.iskcondesiretree.com/eBooks/Krishna_Book/Krishna_Book.pdf) and [Krishna Book Chapter 2](https://vedabase.io/en/library/kb/3/) - Birth of Lord Krishna, [Kaṁsa Begins His Persecutions](https://vedabase.io/en/library/kb/4/), [Pūtanā Killed](https://vedabase.io/en/library/kb/6/)  
+* Home Work - Practice reciting BG 10.8 and 9, other verses and Songs and Read [Krishna book for children Bal Lila](https://kids.iskcondesiretree.com/eBooks/Krishna_Book/Krishna_Book.pdf)
+and [Stories from Srimad Bhagavatam- Part I] - Ambrish Maharaj (https://kids.iskcondesiretree.com/eBooks/Stories_from_Srimad_Bhagavatam/Stories_from_Srimad_Bhagavatam_Level_02_-_Part-01.pdf)
+
 
 ## References 
 * Bhagavad-gita [BG 10.8](https://vedabase.io/en/library/bg/10/8/)
