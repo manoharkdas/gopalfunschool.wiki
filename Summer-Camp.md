@@ -21,7 +21,7 @@
 and [Stories from Srimad Bhagavatam- Part I](https://kids.iskcondesiretree.com/eBooks/Stories_from_Srimad_Bhagavatam/Stories_from_Srimad_Bhagavatam_Level_02_-_Part-01.pdf)
 
 ## Week#3 - Practice and more stories
-* [BG 10.8](https://vedabase.io/en/library/bg/10/8/) - aham sarvasya prabhavo and [BG 10.9](https://vedabase.io/en/library/bg/10/9/)
+* [BG 10.8](https://vedabase.io/en/library/bg/10/8/) - aham sarvasya prabhavo and [BG 10.9](https://vedabase.io/en/library/bg/10/9/) - Refer Activity Book BG 10.8 and BG 10.9
 * [Prayers-1](https://github.com/manoharkdas/gopalfunschool/blob/main/study/GFS_1.pdf) - Practice
 `   - Hare Krishna mahamantra `
    `- Om agyana timirandhasya `
