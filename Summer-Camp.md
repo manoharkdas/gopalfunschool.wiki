@@ -30,9 +30,9 @@ and [Stories from Srimad Bhagavatam- Part I](https://kids.iskcondesiretree.com/e
 * Songs - Practice - [Krishna Krishna Krishna he](http://kksongs.org/songs/k/krsnakrsnakrsnakrsna.html) `
 * Yoga Asanas- Pawan Muktasana series 
 * Stories - [Krishna book for children Bal Lila](https://kids.iskcondesiretree.com/eBooks/Krishna_Book/Krishna_Book.pdf) and [Krishna Book Chapter 2](https://vedabase.io/en/library/kb/3/) - Birth of Lord Krishna, [Kaṁsa Begins His Persecutions](https://vedabase.io/en/library/kb/4/), [Pūtanā Killed](https://vedabase.io/en/library/kb/6/)  
-* Home Work - Practice reciting BG 10.8 and 9, other verses and Songs and Read [Krishna book for children Bal Lila](https://kids.iskcondesiretree.com/eBooks/Krishna_Book/Krishna_Book.pdf)
+* Home Work - Practice reciting BG 10.8 and 9 - memorize verse and translation, practice other verses and Songs and Read [Krishna book for children Bal Lila](https://kids.iskcondesiretree.com/eBooks/Krishna_Book/Krishna_Book.pdf)
 and [Stories from Srimad Bhagavatam- Part I](https://kids.iskcondesiretree.com/eBooks/Stories_from_Srimad_Bhagavatam/Stories_from_Srimad_Bhagavatam_Level_02_-_Part-01.pdf) 
-* For Fun try the [fun activities](https://github.com/manoharkdas/gopalfunschool/tree/main/activities) and watch [Little Krishna movie](https://www.youtube.com/watch?v=3V-dmbxWcz4&t=11350s) - 60 mins
+* For Fun try the [coloring Krishna pastimes](https://kids.iskcondesiretree.com/index.php?q=f&f=%2FColoring_books%2FDasavtar_08_Krishna), [fun activities](https://github.com/manoharkdas/gopalfunschool/tree/main/activities) and watch [Little Krishna movie](https://www.youtube.com/watch?v=3V-dmbxWcz4&t=11350s) - 60 mins
 
 
 ## References 
