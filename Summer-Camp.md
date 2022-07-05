@@ -27,7 +27,7 @@ and [Stories from Srimad Bhagavatam- Part I](https://kids.iskcondesiretree.com/e
    `- Om agyana timirandhasya `
    `- Om namo Bhagavate vasudevaya `
    `- Guru Brahma Guru Vishnu `
-* Songs - Practice - [Krishna Krishna Krishna he](https://vedabase.io/en/library/kb/introduction/) `
+* Songs - Practice - [Krishna Krishna Krishna he](http://kksongs.org/songs/k/krsnakrsnakrsnakrsna.html) `
 * Yoga Asanas- Pawan Muktasana series 
 * Stories - [Krishna book for children Bal Lila](https://kids.iskcondesiretree.com/eBooks/Krishna_Book/Krishna_Book.pdf) and [Krishna Book Chapter 2](https://vedabase.io/en/library/kb/3/) - Birth of Lord Krishna, [Kaṁsa Begins His Persecutions](https://vedabase.io/en/library/kb/4/), [Pūtanā Killed](https://vedabase.io/en/library/kb/6/)  
 * Home Work - Practice reciting BG 10.8 and 9, other verses and Songs and Read [Krishna book for children Bal Lila](https://kids.iskcondesiretree.com/eBooks/Krishna_Book/Krishna_Book.pdf)
@@ -38,6 +38,7 @@ and [Stories from Srimad Bhagavatam- Part I] - Ambrish Maharaj (https://kids.isk
 * Bhagavad-gita [BG 10.8](https://vedabase.io/en/library/bg/10/8/)
 * [Krishna Book](https://vedabase.io/en/library/kb/) by Srila Prabhupada 
 * [Krishna book for children](https://kids.iskcondesiretree.com/eBooks/Krishna_Book/Krishna_Book.pdf)
+* Song - [Krsna Krsna Krsna Krsna (from the Krsna book)](http://kksongs.org/songs/k/krsnakrsnakrsnakrsna.html)
 * [Stories from Srimad Bhagavatam- Part I](https://kids.iskcondesiretree.com/eBooks/Stories_from_Srimad_Bhagavatam/Stories_from_Srimad_Bhagavatam_Level_02_-_Part-01.pdf)
 * [Stories from Srimad Bhagavatam- Part II](https://kids.iskcondesiretree.com/eBooks/Stories_from_Srimad_Bhagavatam/Stories_from_Srimad_Bhagavatam_Level_02_-_Part-02.pdf)
 * [Stories from Srimad Bhagavatam- Part III](https://kids.iskcondesiretree.com/eBooks/Stories_from_Srimad_Bhagavatam/Stories_from_Srimad_Bhagavatam_Level_02_-_Part-03.pdf)
