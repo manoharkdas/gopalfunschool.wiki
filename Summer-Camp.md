@@ -36,7 +36,7 @@ and [Stories from Srimad Bhagavatam- Part I](https://kids.iskcondesiretree.com/e
 
 
 ## References 
-* Bhagavad-gita [BG 10.8](https://vedabase.io/en/library/bg/10/8/)
+* Bhagavad-gita [BG 10.8](https://vedabase.io/en/library/bg/10/8/), [BG 10.9](https://vedabase.io/en/library/bg/10/9/)
 * BG Activity Book - https://github.com/manoharkdas/gopalfunschool/blob/main/BG/
 * [Krishna Book](https://vedabase.io/en/library/kb/) by Srila Prabhupada 
 * [Krishna book for children](https://kids.iskcondesiretree.com/eBooks/Krishna_Book/Krishna_Book.pdf)
