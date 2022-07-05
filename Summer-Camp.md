@@ -20,7 +20,7 @@
 * Home Work - Practice reciting BG 10.8 and translation (write the translation in a notebook) - memorize BG 10.8 verse and translation, and Read [Krishna book for children Chapter 2-3](https://kids.iskcondesiretree.com/eBooks/Krishna_Book/Krishna_Book.pdf)
 and [Stories from Srimad Bhagavatam- Part I](https://kids.iskcondesiretree.com/eBooks/Stories_from_Srimad_Bhagavatam/Stories_from_Srimad_Bhagavatam_Level_02_-_Part-01.pdf)
 
-## Week#3 - BG 10.8-9 and more stories
+## Week#3 - BG 10.8-9 and more stories and fun activities
 * [BG 10.8](https://vedabase.io/en/library/bg/10/8/) - aham sarvasya prabhavo and [BG 10.9](https://vedabase.io/en/library/bg/10/9/) - Refer [BG Activity Book](https://github.com/manoharkdas/gopalfunschool/tree/main/BG) BG 10.8 and BG 10.9
 * [Prayers-1](https://github.com/manoharkdas/gopalfunschool/blob/main/study/GFS_1.pdf) - Practice
 `   - Hare Krishna mahamantra `
