@@ -36,7 +36,7 @@ and [Stories from Srimad Bhagavatam- Part I](https://kids.iskcondesiretree.com/e
 
 ## Week#4 - repeat of week 3 
 
-## Week#5 - Practice all BG 10.8-11 verses (catur sloki gita) and stories 
+## Week#5 - Practice BG 10.8-11 verses (catur sloki gita) and stories 
 
 
  
