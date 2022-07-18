@@ -34,6 +34,12 @@ and [Stories from Srimad Bhagavatam- Part I](https://kids.iskcondesiretree.com/e
 and [Stories from Srimad Bhagavatam- Part I](https://kids.iskcondesiretree.com/eBooks/Stories_from_Srimad_Bhagavatam/Stories_from_Srimad_Bhagavatam_Level_02_-_Part-01.pdf) 
 * For Fun try the [coloring Krishna pastimes](https://kids.iskcondesiretree.com/index.php?q=f&f=%2FColoring_books%2FDasavtar_08_Krishna), [fun activities](https://github.com/manoharkdas/gopalfunschool/tree/main/activities) and watch [Little Krishna movie](https://www.youtube.com/watch?v=3V-dmbxWcz4&t=11350s) - 60 mins
 
+## Week#4 - repeat of week 3 
+
+## Week#5 - Practice all BG 10.8-11 verses (catur sloki gita) and stories 
+
+
+ 
 
 ## References 
 * Bhagavad-gita [BG 10.8](https://vedabase.io/en/library/bg/10/8/), [BG 10.9](https://vedabase.io/en/library/bg/10/9/)
