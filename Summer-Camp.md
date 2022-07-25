@@ -36,13 +36,13 @@ and [Stories from Srimad Bhagavatam- Part I](https://kids.iskcondesiretree.com/e
 
 ## Week#4 - repeat of week 3 
 
-## Week#5 - Practice BG 10.8-11 verses (catur sloki gita) and stories 
+## Week#5 - Practice BG 10.8-12 verses (catur sloki gita) and stories 
 
-
+## Week#6 - More practice of Practice BG 10.8-12 verses (catur sloki gita) and stories 
  
 
 ## References 
-* Bhagavad-gita [BG 10.8](https://vedabase.io/en/library/bg/10/8/), [BG 10.9](https://vedabase.io/en/library/bg/10/9/)
+* Bhagavad-gita [BG 10.8](https://vedabase.io/en/library/bg/10/8/), [BG 10.9](https://vedabase.io/en/library/bg/10/9/), , [BG 10.10](https://vedabase.io/en/library/bg/10/10/), [BG 10.11](https://vedabase.io/en/library/bg/10/11/), , [BG 10.12](https://vedabase.io/en/library/bg/10/12-13/)
 * BG Activity Book - https://github.com/manoharkdas/gopalfunschool/blob/main/BG/
 * [Krishna Book](https://vedabase.io/en/library/kb/) by Srila Prabhupada 
 * [Krishna book for children](https://kids.iskcondesiretree.com/eBooks/Krishna_Book/Krishna_Book.pdf)
