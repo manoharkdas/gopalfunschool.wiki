@@ -40,6 +40,9 @@ and [Stories from Srimad Bhagavatam- Part I](https://kids.iskcondesiretree.com/e
 
 ## Week#6 - More practice of Practice BG 10.8-12 verses (catur sloki gita) and stories 
  
+## Week#7 - More practice of Practice BG 10.8-12 verses (catur sloki gita) and stories + Yoga - Surya Namaskar
+
+## Week#8 - More practice of Practice BG 10.8-12 verses (catur sloki gita) and stories 
 
 ## References 
 * Bhagavad-gita [BG 10.8](https://vedabase.io/en/library/bg/10/8/), [BG 10.9](https://vedabase.io/en/library/bg/10/9/), , [BG 10.10](https://vedabase.io/en/library/bg/10/10/), [BG 10.11](https://vedabase.io/en/library/bg/10/11/), , [BG 10.12](https://vedabase.io/en/library/bg/10/12-13/)
