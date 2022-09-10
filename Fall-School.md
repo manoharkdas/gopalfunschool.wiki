@@ -5,7 +5,7 @@
 * Stories 
     - Vamanadeva and Prahlad Maharaj - [Stories from Srimad Bhagavatam- Part III](https://kids.iskcondesiretree.com/eBooks/Stories_from_Srimad_Bhagavatam/Stories_from_Srimad_Bhagavatam_Level_02_-_Part-03.pdf)
 * Home work 
-     - Coloring - [Baby Krishna ](https://gurukul.iskcondesiretree.com/wp-content/content/Colouring/Vaman-Avatara/Colouring%20Books%20-%20Vaman%20Avatara%20-%204-6%20years%2C%207-9%20years%2C%2010-14%20years%20-%20Vaman%20Avatara%20Colouring%20Sheet%2005.pdf)
+     - Coloring - [Lord Vamana ](https://gurukul.iskcondesiretree.com/wp-content/content/Colouring/Vaman-Avatara/Colouring%20Books%20-%20Vaman%20Avatara%20-%204-6%20years%2C%207-9%20years%2C%2010-14%20years%20-%20Vaman%20Avatara%20Colouring%20Sheet%2005.pdf)
      - Watch - [Vamana deva](https://gurukul.iskcondesiretree.com/vamana-avatar-the-dwarf-incarnation/) 
      - Read  - Story of Vamanadeva and Prahlad Maharaj - [Stories from Srimad Bhagavatam- Part III](https://kids.iskcondesiretree.com/eBooks/Stories_from_Srimad_Bhagavatam/Stories_from_Srimad_Bhagavatam_Level_02_-_Part-03.pdf)
 
