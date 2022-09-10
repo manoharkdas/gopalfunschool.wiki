@@ -11,7 +11,7 @@
 
 
 
-## Week#2 - Practice BG 10-8-12 and more stories
+## Week#2 - Practice BG 10.8-12 and more stories
 * [BG 10.8-12](https://github.com/manoharkdas/gopalfunschool/blob/main/BG/BhagavatVerses.pdf) 
 * [Prayers-1](https://github.com/manoharkdas/gopalfunschool/blob/main/study/GFS_1.pdf) - Practice
 `   - Hare Krishna mahamantra `
