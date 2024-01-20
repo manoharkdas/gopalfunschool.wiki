@@ -1,4 +1,4 @@
-## Gopal Fun School - Spring 2023 session 
+## Gopal Fun School - 2024 session 
 
 
 
